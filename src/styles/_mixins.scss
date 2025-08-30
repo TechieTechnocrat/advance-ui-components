@@ -1,0 +1,36 @@
+@mixin mobileview {
+  @media only screen and (max-width: 700px) {
+    @content;
+  }
+}
+
+@mixin sm {
+  @media only screen and (max-width: 640px) {
+    @content;
+  }
+}
+@mixin md {
+  @media only screen and (max-width: 768px) {
+    @content;
+  }
+}
+@mixin lg {
+  @media only screen and (max-width: 1024px) {
+    @content;
+  }
+}
+@mixin lg-med {
+  @media only screen and (max-width: 1130px) {
+    @content;
+  }
+}
+@mixin xl {
+  @media only screen and (max-width: 1455px) {
+    @content;
+  }
+}
+@mixin xxl {
+  @media only screen and (max-width: 1536px) {
+    @content;
+  }
+}
